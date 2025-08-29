@@ -1,0 +1,138 @@
+body {
+    margin: 0; 
+}
+
+h1, p {
+    color: rgb(0, 0, 0); 
+}
+
+
+nav {
+    display: flex; 
+    flex-direction: row; 
+    justify-content: flex-start; 
+    align-items: center; 
+    height: 30px;
+    background-color: #FFF;
+    border-top: 50px solid #D92929;
+    padding: 0 10px 10px 15px;
+}
+
+.Logo img {
+    width: 100px;
+    height: auto;
+    margin-top: -50px; 
+}
+
+ul {
+    display: flex; 
+    flex-direction: row; 
+    justify-content: flex-start; 
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    list-style: none; 
+}
+
+
+    li {
+    margin: top;
+    padding: 45px 60px 30px 20px; 
+    text-wrap: nowrap;
+    font-family: Helvetica
+
+}
+li:hover{
+    cursor: pointer;
+    color: #D92929;    
+}
+
+.social-icons{
+    margin-top: 10px;
+}
+.DESCONTO {
+    background-color: #D92929;
+    width: 250px;          
+    height: 60px;          
+    display: flex;              
+    align-items: center;        
+    justify-content: center;   
+    border-radius: 50px; 
+    margin: 20px auto; 
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    
+}
+
+.DESCONTO h2 {
+    color: #fff;          
+    font-size: 16px;
+    margin: 0;             
+    text-align: center;
+
+}
+.DESCONTO {
+    background-color: #D92929;
+    width: 250px;          
+    height: 60px;          
+    display: flex;              
+    align-items: center;        
+    justify-content: center;   
+    border-radius: 50px; 
+    margin: 20px auto; 
+    cursor: pointer;
+    transition: transform 0.3s ease; 
+}
+
+.DESCONTO:hover {
+    transform: scale(1.1); 
+}
+
+.Sorvetes {        
+    display: flex;              
+    align-items: center;        
+    justify-content: center;   
+    margin-top: 20px;
+}
+footer{
+    background-color: #D92929;
+}
+.footer1{
+    margin-left: 70px;
+    align-items: flex-start;
+}
+.logofooter{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.textosfooter{
+    color: #FFF;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 180px;
+}
+.iconefooter{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: scale(1.5);
+    border-radius: 50px;
+
+}
+
+.imagemcopy{
+    display: flex;
+    color: #FFF;
+}
+
+.abacate{
+    text-wrap: nowrap;
+}
+
+.loc{
+   color: #FFF;
+}
+
+
